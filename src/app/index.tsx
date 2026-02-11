@@ -1,13 +1,10 @@
-import { View, Text, Button } from "react-native";
-import { router } from "expo-router";
+import { View } from "react-native";
+import { HomeHeader } from "@/components/HomeHeader";
 
 export default function Index() {
   return (
-    <View style={{ flex: 1, alignItems: "center", justifyContent: "center" }}>
-        <Text>Olá Mundo!</Text>
-        <Button title="Nova Meta" onPress={() => router.navigate("target")}/>
-        <Button title="Go to Transaction" onPress={() => router.navigate("/transaction/123")}/>
-        <Button title="Progresso" onPress={() => router.navigate("in-progress/456")}/>
+    <View style={{ flex: 1 }}>
+      <HomeHeader data={{total: "R$ 2.680,00 "}}/>
     </View>
   )
 }
